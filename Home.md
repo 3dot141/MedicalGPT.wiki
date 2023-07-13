@@ -6,4 +6,4 @@
 
 # English Docs
 
-1. [[Model Training Details](https://github.com/3dot141/MedicalGPT/wiki/Training-Details)](
+1. [Model Training Details](https://github.com/3dot141/MedicalGPT/wiki/Training-Details)
